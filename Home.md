@@ -9,6 +9,6 @@ The [release-tools repository] (https://github.com/boostorg/release-tools) is no
 ## Wiki table of contents
 
 * Check lists
-  * New library checklist
+  * [[New library checklist|New-Library-Checklist]]
 
 
